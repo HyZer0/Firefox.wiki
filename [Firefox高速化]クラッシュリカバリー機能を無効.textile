@@ -1,0 +1,6 @@
+※ 必ず自己責任で以下の設定を行うようにお願い致します。
+
+1．ブラウザのURLバーに「about:config」を入力し、アクセス(警告画面は同意)
+2．検索バーで「browser.sessionstore.resume_from_crash」を検索
+3．対象をダブルクリックし、値を「false」に変更
+4．END.
